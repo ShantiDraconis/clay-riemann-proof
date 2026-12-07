@@ -88,3 +88,4 @@ import ClayRiemannProof.EixoRiemann.Familia
 import ClayRiemannProof.EixoRiemann.PsiZeros
 import ClayRiemannProof.MathlibCandidates.Hurwitz
 import ClayRiemannProof.MathlibCandidates.PsiZeroFree
+import ClayRiemannProof.MCoreEstados
