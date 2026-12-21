@@ -1,0 +1,1137 @@
+{
+ "repositorio": "ShantiDraconis/clay-riemann-proof",
+ "nota": "A continuação numérica está pausada desde 13/11/2026; nada aqui rodou cálculo novo. Último CI verde registrado: execução 43401888535 (main 1b6b252). O main atual tem 58 commits depois disso e as últimas execuções do workflow Lean falham em 3–4 s (falha de infraestrutura, não de prova); os graus 100 valem para o que já estava em 1b6b252. Hipóteses de janela: 43 da continuação + PlattTrudgian2021 + JanelaArb2026 = 45.",
+ "itens": [
+  {
+   "id": "PlattTrudgian2021",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/FiniteWorlds.lean",
+     "nome": "PlattTrudgian2021"
+    }
+   ],
+   "enunciado": "RHateZ 3000175332800",
+   "evidencias": [
+    {
+     "tipo": "literatura",
+     "lado": "pro",
+     "nota": "Platt e Trudgian, Bull. LMS 2021: todos os zeros com 0 < Im ≤ 3 000 175 332 800 estão na reta"
+    }
+   ],
+   "cota": "|Im| ≤ 3 000 175 332 800",
+   "remocao": "formalizar a verificação publicada (fora de alcance hoje)"
+  },
+  {
+   "id": "JanelaArb2026",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/PrimeiroFora.lean",
+     "nome": "JanelaArb2026"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000175332800 3000175342471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, contagem de Turing; ver VALORES_FIXADOS.md (rodada 0)"
+    }
+   ],
+   "cota": "Im ∈ [3 000 175 332 800, 3 000 175 342 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000175342471 3000175822471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 175 342 471, 3 000 175 822 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026b",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026b"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000175822471 3000177742471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 175 822 471, 3 000 177 742 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026c",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026c"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000177742471 3000180142471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 177 742 471, 3 000 180 142 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026d",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026d"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000180142471 3000181222471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 180 142 471, 3 000 181 222 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026e",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026e"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000181222471 3000181942471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 181 222 471, 3 000 181 942 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026f",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026f"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000181942471 3000182662471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 181 942 471, 3 000 182 662 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026g",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026g"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000182662471 3000183382471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 182 662 471, 3 000 183 382 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026h",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026h"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000183382471 3000184102471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 183 382 471, 3 000 184 102 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026i",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026i"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000184102471 3000184822471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 184 102 471, 3 000 184 822 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026j",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026j"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000184822471 3000185542471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 184 822 471, 3 000 185 542 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026k",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026k"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000185542471 3000186262471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 185 542 471, 3 000 186 262 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026l",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026l"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000186262471 3000186982471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 186 262 471, 3 000 186 982 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026m",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026m"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000186982471 3000187702471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 186 982 471, 3 000 187 702 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026n",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026n"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000187702471 3000188422471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 187 702 471, 3 000 188 422 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026o",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026o"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000188422471 3000189142471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 188 422 471, 3 000 189 142 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026p",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026p"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000189142471 3000189862471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 189 142 471, 3 000 189 862 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026q",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026q"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000189862471 3000190582471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 189 862 471, 3 000 190 582 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026r",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026r"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000190582471 3000191302471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 190 582 471, 3 000 191 302 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026s",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026s"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000191302471 3000192022471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 191 302 471, 3 000 192 022 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026t",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026t"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000192022471 3000192742471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 192 022 471, 3 000 192 742 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026u",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026u"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000192742471 3000193462471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 192 742 471, 3 000 193 462 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026v",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026v"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000193462471 3000194182471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 193 462 471, 3 000 194 182 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026w",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026w"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000194182471 3000194902471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 194 182 471, 3 000 194 902 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026x",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026x"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000194902471 3000195622471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 194 902 471, 3 000 195 622 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026y",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026y"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000195622471 3000196342471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 195 622 471, 3 000 196 342 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026z",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026z"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000196342471 3000197062471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 196 342 471, 3 000 197 062 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026aa",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026aa"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000197062471 3000197782471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 197 062 471, 3 000 197 782 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ab",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ab"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000197782471 3000198502471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 197 782 471, 3 000 198 502 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ac",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ac"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000198502471 3000199222471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 198 502 471, 3 000 199 222 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ad",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ad"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000199222471 3000199942471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 199 222 471, 3 000 199 942 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ae",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ae"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000199942471 3000200662471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 199 942 471, 3 000 200 662 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026af",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026af"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000200662471 3000201382471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 200 662 471, 3 000 201 382 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ag",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ag"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000201382471 3000202102471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 201 382 471, 3 000 202 102 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ah",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ah"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000202102471 3000202822471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 202 102 471, 3 000 202 822 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ai",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ai"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000202822471 3000203542471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 202 822 471, 3 000 203 542 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026aj",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026aj"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000203542471 3000204262471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 203 542 471, 3 000 204 262 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ak",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ak"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000204262471 3000204982471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 204 262 471, 3 000 204 982 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026al",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026al"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000204982471 3000205702471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 204 982 471, 3 000 205 702 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026am",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026am"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000205702471 3000206422471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 205 702 471, 3 000 206 422 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026an",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026an"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000206422471 3000207142471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 206 422 471, 3 000 207 142 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ao",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ao"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000207142471 3000207862471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 207 142 471, 3 000 207 862 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026ap",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026ap"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000207862471 3000208582471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 207 862 471, 3 000 208 582 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "JanelaContinuacao2026aq",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "JanelaContinuacao2026aq"
+    }
+   ],
+   "enunciado": "JanelaNaReta 3000208582471 3000209302471",
+   "evidencias": [
+    {
+     "tipo": "verificacao_intervalar",
+     "lado": "pro",
+     "nota": "FLINT 3 / Arb, 256 bits, déficit 0 na colagem; execuções em VALORES_FIXADOS.md"
+    }
+   ],
+   "cota": "Im ∈ [3 000 208 582 471, 3 000 209 302 471]",
+   "remocao": "checar o certificado Arb dentro do Lean"
+  },
+  {
+   "id": "RHateZ_3000209302471",
+   "tipo": "teorema condicional no kernel",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Continuacao.lean",
+     "nome": "rhAteZ_continuacao43"
+    }
+   ],
+   "enunciado": "(45 hipóteses nomeadas) → RHateZ 3000209302471",
+   "evidencias": [
+    {
+     "tipo": "prova_kernel_ci",
+     "lado": "pro",
+     "nota": "a implicação: CI Lean 43401888535 verde (main 1b6b252), axiomas [propext, Classical.choice, Quot.sound], guarda em Audit.lean"
+    }
+   ],
+   "depende_de": [
+    "PlattTrudgian2021",
+    "JanelaArb2026",
+    "JanelaContinuacao2026",
+    "JanelaContinuacao2026b",
+    "JanelaContinuacao2026c",
+    "JanelaContinuacao2026d",
+    "JanelaContinuacao2026e",
+    "JanelaContinuacao2026f",
+    "JanelaContinuacao2026g",
+    "JanelaContinuacao2026h",
+    "JanelaContinuacao2026i",
+    "JanelaContinuacao2026j",
+    "JanelaContinuacao2026k",
+    "JanelaContinuacao2026l",
+    "JanelaContinuacao2026m",
+    "JanelaContinuacao2026n",
+    "JanelaContinuacao2026o",
+    "JanelaContinuacao2026p",
+    "JanelaContinuacao2026q",
+    "JanelaContinuacao2026r",
+    "JanelaContinuacao2026s",
+    "JanelaContinuacao2026t",
+    "JanelaContinuacao2026u",
+    "JanelaContinuacao2026v",
+    "JanelaContinuacao2026w",
+    "JanelaContinuacao2026x",
+    "JanelaContinuacao2026y",
+    "JanelaContinuacao2026z",
+    "JanelaContinuacao2026aa",
+    "JanelaContinuacao2026ab",
+    "JanelaContinuacao2026ac",
+    "JanelaContinuacao2026ad",
+    "JanelaContinuacao2026ae",
+    "JanelaContinuacao2026af",
+    "JanelaContinuacao2026ag",
+    "JanelaContinuacao2026ah",
+    "JanelaContinuacao2026ai",
+    "JanelaContinuacao2026aj",
+    "JanelaContinuacao2026ak",
+    "JanelaContinuacao2026al",
+    "JanelaContinuacao2026am",
+    "JanelaContinuacao2026an",
+    "JanelaContinuacao2026ao",
+    "JanelaContinuacao2026ap",
+    "JanelaContinuacao2026aq"
+   ],
+   "cota": "RH com cota: |Im| ≤ 3 000 209 302 471",
+   "remocao": "as 45 hipóteses saem quando os certificados Arb forem checados no kernel; aí este item vira VERDADEIRO (booleano) sem hipóteses"
+  },
+  {
+   "id": "RH_acima_da_cota",
+   "tipo": "resíduo",
+   "locais": [],
+   "enunciado": "todo zero não trivial com |Im| > 3 000 209 302 471 está em Re = ½",
+   "evidencias": [],
+   "cota": "",
+   "remocao": "é o que resta de RH; aberto"
+  },
+  {
+   "id": "Target",
+   "tipo": "enunciado oficial",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Main.lean",
+     "nome": "Target"
+    }
+   ],
+   "enunciado": "RiemannHypothesis (Mathlib)",
+   "evidencias": [
+    {
+     "tipo": "argumento_escrito",
+     "lado": "pro",
+     "nota": "Target ⟸ RHateZ(T) ∧ resíduo acima de T (separação por altura)"
+    }
+   ],
+   "depende_de": [
+    "RHateZ_3000209302471",
+    "RH_acima_da_cota"
+   ],
+   "cota": "",
+   "remocao": "OPEN_MATH = true"
+  },
+  {
+   "id": "clay_como_proposto",
+   "tipo": "enunciado refutado no kernel",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Clay.lean",
+     "nome": "clay_como_proposto_falso"
+    }
+   ],
+   "enunciado": "∀ ρ, ζ ρ = 0 → Re ρ = ½ (sem excluir zeros triviais)",
+   "evidencias": [
+    {
+     "tipo": "contraexemplo_kernel",
+     "lado": "contra",
+     "nota": "ζ(−2) = 0 e Re(−2) = −2; arquivo inalterado desde 27d4f51 (02/11), dentro do build verde de 1b6b252"
+    }
+   ],
+   "cota": "",
+   "remocao": "o alvo correto é o RiemannHypothesis da Mathlib"
+  },
+  {
+   "id": "CriterioDeLi",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Li.lean",
+     "nome": "CriterioDeLi"
+    }
+   ],
+   "enunciado": "RH ⟺ λ_n ≥ 0 para todo n ≥ 1",
+   "evidencias": [
+    {
+     "tipo": "literatura",
+     "lado": "pro",
+     "nota": "Li 1997; Bombieri–Lagarias 1999"
+    }
+   ],
+   "cota": "",
+   "remocao": "formalizar o critério"
+  },
+  {
+   "id": "PositividadeDeLi",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Li.lean",
+     "nome": "PositividadeDeLi"
+    }
+   ],
+   "enunciado": "λ_n ≥ 0 para todo n ≥ 1",
+   "evidencias": [],
+   "cota": "verificável para cada n finito",
+   "remocao": "aberto (equivale a RH)"
+  },
+  {
+   "id": "RH_iff_Lambda",
+   "tipo": "hipótese nomeada (def Prop)",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Ht.lean",
+     "nome": "RH_iff_Lambda"
+    }
+   ],
+   "enunciado": "RH ⟺ Λ ≤ 0",
+   "evidencias": [
+    {
+     "tipo": "literatura",
+     "lado": "pro",
+     "nota": "de Bruijn 1950; Newman 1976"
+    }
+   ],
+   "cota": "",
+   "remocao": "formalizar"
+  },
+  {
+   "id": "Lambda_le_0",
+   "tipo": "resíduo",
+   "locais": [],
+   "enunciado": "Λ ≤ 0 (constante de de Bruijn–Newman)",
+   "evidencias": [],
+   "cota": "Λ ≥ 0 (Rodgers–Tao 2020) e Λ ≤ 0,2 (Platt–Trudgian 2021): Λ ≤ 0 equivale a Λ = 0",
+   "remocao": "aberto (equivale a RH)"
+  },
+  {
+   "id": "target_de_li",
+   "tipo": "teorema condicional no kernel",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Clay.lean",
+     "nome": "target_de_li"
+    }
+   ],
+   "enunciado": "CriterioDeLi → PositividadeDeLi → Target",
+   "evidencias": [
+    {
+     "tipo": "prova_kernel_ci",
+     "lado": "pro",
+     "nota": "build verde de 1b6b252"
+    }
+   ],
+   "depende_de": [
+    "CriterioDeLi",
+    "PositividadeDeLi"
+   ],
+   "cota": "",
+   "remocao": ""
+  },
+  {
+   "id": "target_de_dbn",
+   "tipo": "teorema condicional no kernel",
+   "locais": [
+    {
+     "arquivo": "ClayRiemannProof/Fronteira/Clay.lean",
+     "nome": "target_de_dbn"
+    }
+   ],
+   "enunciado": "RH_iff_Lambda → Λ ≤ 0 → Target",
+   "evidencias": [
+    {
+     "tipo": "prova_kernel_ci",
+     "lado": "pro",
+     "nota": "build verde de 1b6b252"
+    }
+   ],
+   "depende_de": [
+    "RH_iff_Lambda",
+    "Lambda_le_0"
+   ],
+   "cota": "",
+   "remocao": ""
+  }
+ ]
+}
