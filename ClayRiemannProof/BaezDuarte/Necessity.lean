@@ -1,4 +1,4 @@
-import ClayRiemannProof.BaezDuarte.NecessityFramework
+import ClayRiemannProof.BaezDuarte.NecessityFrameworkBase
 import ClayRiemannProof.Zeta.PerronSmoothed
 import ClayRiemannProof.Zeta.Ratio
 import Mathlib.NumberTheory.LSeries.ZetaZeros
