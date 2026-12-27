@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "classification": "SOURCE_ONLY_CANDIDATE_NOT_KERNEL_REPLAYED",
+  "frontier": "RH local finite zero uniqueness and simplicity, not an RH terminal witness",
+  "master_checkpoint": {
+    "repo": "ShantiDraconis/M-private",
+    "branch": "repair/exact-parameter-ledger-20261225",
+    "path": "universe/out/exact_parameter_worklist_20261225.json",
+    "blob": "dc10cedb35d57c68736fbac2e847270835ead444",
+    "pending": 1410,
+    "proofs": 772,
+    "refutations": 87,
+    "roles": 567,
+    "final_root_independent": 0,
+    "official_debits_this_delta": 0
+  },
+  "historical_source": {
+    "repository": "ShantiDraconis/clay-riemann-proof",
+    "commit": "cfc6c67f6fa36053eae790f4f9b011291f20f825",
+    "files": [
+      {
+        "path": "ClayRiemannProof/CertifiedZeros/LargerBall.lean",
+        "blob": "16441a3000dde7fb8a4a5da0404d2661543bcddc"
+      },
+      {
+        "path": "ClayRiemannProof/CertifiedZeros/FirstZero.lean",
+        "blob": "685f7117c263077bf8ca987415c1ddf96928ced0"
+      },
+      {
+        "path": "lean-toolchain",
+        "blob": "0fc4336929df18cb6edbdcce0498f49d38877271",
+        "literal": "leanprover/lean4:v4.36.0-rc2"
+      },
+      {
+        "path": "lake-manifest.json",
+        "blob": "7bd50340893db21bb07804b0f389def6a8950d18",
+        "mathlib": "8fe7ce475b056f0b266d7107893f2c4d772c712f",
+        "ClayRiemann": "47fe26ac0fce1c611a8d26b6959dc108e4268092"
+      }
+    ],
+    "same_blobs_on_main_at_retrieval": true,
+    "historical_workflow_runs": [
+      {
+        "id": 41918563890,
+        "conclusion": "success"
+      },
+      {
+        "id": 41917175681,
+        "conclusion": "success"
+      }
+    ],
+    "workflow_scope": "Historical source only; not a delta replay or declaration-specific axiom audit."
+  },
+  "source": {
+    "path": "ClayRiemannProof/CertifiedZeros/LargerBallOptimized.lean",
+    "commit": "51df82c04222edb3c8e5bb28a7400016b9569b13",
+    "blob": "83185abdc5592026e895fbac309b77c5e91d7b21",
+    "connector_readback_exact": true
+  },
+  "theorem_candidates": [
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.equal_radii_product_optimal",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.cond_half_014458",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.zero_na_bola_014458",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.norm_deriv_g_q",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.norm_deriv_g_0268",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.lip_g_0268",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    },
+    {
+      "name": "ClayRiemannProof.CertifiedZeros.LargerBall.unico_ate_0_0268",
+      "status": "UNEXECUTED_LEAN_SOURCE",
+      "print_axioms_in_source": true
+    }
+  ],
+  "rational_verification": {
+    "method": "Exact integer rational arithmetic evaluated via JavaScript BigInt and gcd normalization; not Lean kernel proof",
+    "old_radius": "9/625",
+    "new_radius": "67/2500",
+    "radius_ratio": "67/36",
+    "dl": "1/100000",
+    "rr": "1/1000000",
+    "B": "1",
+    "bounds": [
+      {
+        "R": "7229/500000",
+        "r1": "192771/1000000",
+        "r2": "192771/1000000",
+        "q": "1/2",
+        "lhs": "145534695144143/371606584410000",
+        "rhs": "78329/200000",
+        "positive_margin": "63312142229/7432131688200000"
+      },
+      {
+        "R": "67/2500",
+        "r1": "933/5000",
+        "r2": "933/5000",
+        "q": "99/100",
+        "lhs": "6722521247/8704890000",
+        "rhs": "7754571/10000000",
+        "positive_margin": "27747508219/8704890000000"
+      }
+    ]
+  },
+  "candidates_one_based": [
+    {
+      "row": 1428,
+      "exact_consumer": "B_nonneg",
+      "context": "B bound for arbitrary parameter; concrete B=1 producer `fun w hw => by simpa using cota_disco_quadrado hw`",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1447,
+      "exact_consumer": "dq_le_geral",
+      "context": "0 < r1; concretely norm_num",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1448,
+      "exact_consumer": "dq_le_geral",
+      "context": "0 < r2; concretely norm_num",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1449,
+      "exact_consumer": "dq_le_geral",
+      "context": "R+r1+r2 ≤ 2/5; concretely norm_num",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1450,
+      "exact_consumer": "dq_le_geral",
+      "context": "dl ≤ R; concretely norm_num [FirstZero.dl]",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1566,
+      "exact_consumer": "lip_g_geral",
+      "context": "CondicaoGeral; specialized `cond_half_014458`",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    },
+    {
+      "row": 1744,
+      "exact_consumer": "g_maps_geral",
+      "context": "rr ≤ R; concretely norm_num [FirstZero.rr]",
+      "role": "CONTEXT_GUARD_NOT_UNIVERSAL_PROOF"
+    }
+  ],
+  "derivation": "Historical lip_deriv_geral, deriv_menos_c_geral and cota_disco_quadrado with generalized q. Since existing rho in tiny ball already exists, any other zero in enlarged ball yields fixed points g(w)=w and g(rho)=rho. Lipschitz 0.99 yields dist(w,rho)=0. Nonzero derivative follows from norm_deriv_g_0268. Does not need g map enlarged ball to itself.",
+  "validation": {
+    "lean_executed": false,
+    "artifact_sha": null,
+    "axiom_output": null,
+    "ci_triggered_by_request": false,
+    "railway_spend_new": 0,
+    "compiler_block": "No attached execution environment/Lean in this round; historical pin is 4.36 RC2, differs from M-private required 4.35 Mathlib 56a0058; both original replay and exact transport needed before considering any ledger debit."
+  },
+  "next": "Incremental lake env lean ClayRiemannProof/CertifiedZeros/LargerBallOptimized.lean under original pins, capture actual #print axioms and OLean hashes; replay exact 4.35 master transport. For stronger bound investigate second derivative Cauchy bound 2B/d² rather than iterated first derivatives 4B/d². No RH or lowest-zero claim."
+}
