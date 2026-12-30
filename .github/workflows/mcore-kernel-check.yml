@@ -1,0 +1,89 @@
+name: M-Core kernel check (executor alternativo)
+
+on:
+  push:
+    branches: ['ci/mcore-kernel-check']
+    paths: ['.github/workflows/mcore-kernel-check.yml', 'alvo.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mcore-kernel-check
+  cancel-in-progress: false
+
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: host
+      - name: Alvo
+        id: alvo
+        run: |
+          echo "sha=$(sed -n 1p host/alvo.txt)" >> "$GITHUB_OUTPUT"
+          echo "mods=$(sed -n 2p host/alvo.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: ShantiDraconis/M-Core
+          ref: ${{ steps.alvo.outputs.sha }}
+          path: mcore
+      - name: elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Toolchain e cache da Mathlib
+        working-directory: mcore/atk-kernel
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/res"
+          { cat lean-toolchain; lake --version; } | tee "$GITHUB_WORKSPACE/res/ambiente.txt"
+          lake exe cache get 2>&1 | tail -n 20 | tee -a "$GITHUB_WORKSPACE/res/ambiente.txt"
+      - name: Build dos módulos
+        working-directory: mcore/atk-kernel
+        run: |
+          for m in ${{ steps.alvo.outputs.mods }}; do
+            echo "== $m" >> "$GITHUB_WORKSPACE/res/build.log"
+            if lake build "$m" >> "$GITHUB_WORKSPACE/res/build.log" 2>&1; then
+              echo "$m BUILD_OK" >> "$GITHUB_WORKSPACE/res/status.txt"
+            else
+              echo "$m BUILD_FALHOU" >> "$GITHUB_WORKSPACE/res/status.txt"
+            fi
+          done
+      - name: Axiomas
+        if: always()
+        working-directory: mcore/atk-kernel
+        run: |
+          for m in ${{ steps.alvo.outputs.mods }}; do
+            f="$(echo "$m" | tr . /).lean"
+            echo "== $f" >> "$GITHUB_WORKSPACE/res/axiomas.log"
+            lake env lean "$f" >> "$GITHUB_WORKSPACE/res/axiomas.log" 2>&1 || echo "ELABORACAO_FALHOU" >> "$GITHUB_WORKSPACE/res/axiomas.log"
+          done
+      - name: leanchecker
+        if: always()
+        working-directory: mcore/atk-kernel
+        run: |
+          for m in ${{ steps.alvo.outputs.mods }}; do
+            echo "== $m" >> "$GITHUB_WORKSPACE/res/leanchecker.log"
+            if lake env leanchecker "$m" >> "$GITHUB_WORKSPACE/res/leanchecker.log" 2>&1; then
+              echo "$m LEANCHECKER_OK" >> "$GITHUB_WORKSPACE/res/status.txt"
+            else
+              echo "$m LEANCHECKER_FALHOU" >> "$GITHUB_WORKSPACE/res/status.txt"
+            fi
+          done
+      - name: Publicar resultado
+        if: always()
+        run: |
+          cd host
+          d="resultados/$(date -u +%Y%m%dT%H%M%SZ)-${{ steps.alvo.outputs.sha }}"
+          mkdir -p "$d"
+          cp "$GITHUB_WORKSPACE"/res/* "$d"/ 2>/dev/null || true
+          if [ -f "$d/build.log" ]; then tail -c 300000 "$d/build.log" > "$d/build_tail.log"; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados
+          git commit -m "Kernel check do M-Core ${{ steps.alvo.outputs.sha }}" || true
+          git push
