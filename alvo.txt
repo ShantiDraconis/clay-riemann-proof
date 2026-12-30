@@ -1,2 +1,2 @@
-072d860a0e171bda66eb510263df0ab87263f825
-ATK.Oraculo.Fidelidade20261230 ATK.Oraculo.GateFidelidade20261230
+c2819645102d5e028f6e5bc116e2b9b051555186
+ATK.Oraculo.Fidelidade20261230 ATK.Oraculo.GateFidelidade20261230 ATK.Oraculo.Universos20261230 ATK.Oraculo.NavierStokesAlvos20261230 ATK.Oraculo.NavierStokesHeranca20261230
